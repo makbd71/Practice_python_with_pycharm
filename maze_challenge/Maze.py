@@ -18,12 +18,3 @@ while not at_goal():
         turn_right()
     elif wall_on_right():
         turn_left()
-    
-
-    
-    
-    
-################################################################
-# WARNING: Do not change this comment.
-# Library Code is below.
-################################################################
