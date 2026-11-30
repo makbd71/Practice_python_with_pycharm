@@ -2,11 +2,10 @@
 
 This is where I practice my Python coding. Each folder is a small program I wrote while learning.
 
-Most of these problems come from my own imagination. 
+Most of these problems come from my own imagination. Building my own problems helps me understand Python better
 
 - Make up a problem by myself
 - Then write the code to solve it
-- Building my own problems helps me understand Python better
 
 ## Projects
 
