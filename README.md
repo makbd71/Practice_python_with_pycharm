@@ -13,3 +13,4 @@ Most of these problems come from my own imagination. Building my own problems he
 |---|---|
 | [maze_challenge](maze_challenge) | Solves the maze challenge in Reeborg's World, for any maze layout. |
 | [Soccer_Score_Counter](Soccer_Score_Counter) | Counts goals in a Barca vs Manchester United match. The first team to score 5 goals wins. |
+| [Love_Calculator](Love_Calculator) | Gives two names a love score using the letters in TRUE and LOVE. Written two ways: with for loops and with a function. |
